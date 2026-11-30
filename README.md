@@ -1,6 +1,6 @@
 # ⚛️ React Learning Journey
 
-Hey! 👋 I'm learning React.js from the basics and preparing for software developer placements.
+Hey! 👋 I'm learning React.js from the basics.
 
 This repository is where I practise JavaScript concepts, learn React step by step, solve coding exercises, and build small projects along the way.
 
